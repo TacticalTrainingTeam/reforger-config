@@ -19,7 +19,7 @@
       "76561198006629559",
       "76561197993044168"
     ],
-    "scenarioId": "{ED2AFC95C61A93E0}Missions/5mike_kolguyev.conf",
+    "scenarioId": "{ED2AFC95C61A93E0}Missions/5mike_frontline_pve.conf",
     "maxPlayers": 80,
     "visible": true,
     "crossPlatform": true,
@@ -243,8 +243,8 @@
         "name": "ACE Weather Dev"
       },
       {
-        "modId": "6A9463344ABBCD27",
-        "name": "5mike Kolguyev 2"
+        "modId": "6AEAA0F8CFF6B43D",
+        "name": "5mike Frontline PvE Bystrany"
       }
     ],
     "modsRequiredByDefault": true
