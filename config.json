@@ -58,8 +58,10 @@
             "m_fDefaultResilienceRegenScale": 0.1,
             "m_fResilienceDamageScale": 0.7,
             "m_fMinHealthScaledForEpinephrine": 0.4,
-            "m_bPlayerCannotDie": 1,
-            "m_bBleedOutForPlayersEnabled": 0,
+            "m_bPlayerCannotDie": true,
+			"m_bLitterEnabled": true,
+			"m_fLitterCleanUpTime": 600.0,
+            "m_bBleedOutForPlayersEnabled": false,
             "m_fBleedingRateScale": 0.3,
             "m_fMaxTotalBleedingRate": -1.0,
             "m_fBloodRegenScale": 1.0,
@@ -71,8 +73,8 @@
             "m_fSecondChanceOnHead": 1.0,
             "m_fSecondChanceOnChest": 1.0,
             "m_fSecondChanceOnAbdomen": 1.0,
-            "m_bSecondChanceForFallDamageEnabled": 1,
-            "m_bSecondChanceForAIEnabled": 0
+            "m_bSecondChanceForFallDamageEnabled": true,
+            "m_bSecondChanceForAIEnabled": false
           },
           "m_ACE_Medical_Hitzones": {
             "m_bOrganHitZonesEnabled": 1,
@@ -85,11 +87,12 @@
             "m_fDefaultPulsePressureKPA": 5.3329,
             "m_UnstableThresholds": {
               "m_fHeartRateLowBPM": 40.0,
-              "m_fHeartRateHighBPM": 145.0,
+              "m_fHeartRateHighBPM": 220.0,
               "m_fMeanArterialPressureLowKPA": 7.11,
               "m_fMeanArterialPressureHighKPA": 29.5,
               "m_fMaxHeartForMeanArterialPressureLowBPM": 80.0,
-              "m_eBloodState": 3
+              "m_eBloodState": 3,
+			  "m_fSpO2": "85.0"
             },
             "m_CriticalThresholds": {
               "m_fHeartRateLowBPM": 30.0,
@@ -97,7 +100,8 @@
               "m_fMeanArterialPressureLowKPA": 5.21,
               "m_fMeanArterialPressureHighKPA": 29.5,
               "m_fMaxHeartForMeanArterialPressureLowBPM": 40.0,
-              "m_eBloodState": 4
+              "m_eBloodState": 4,
+			  "m_fSpO2": "75.0"
             },
             "m_CardiacArrestThresholds": {
               "m_fHeartRateLowBPM": 20.0,
@@ -105,7 +109,8 @@
               "m_fMeanArterialPressureLowKPA": 5.21,
               "m_fMeanArterialPressureHighKPA": 29.5,
               "m_fMaxHeartForMeanArterialPressureLowBPM": 30.0,
-              "m_eBloodState": 5
+              "m_eBloodState": 5,
+			  "m_fSpO2": "65.0"
             },
             "m_CardiacArrestDamageEffect": {
               "m_fBrainDamageRate": 0.2,
@@ -129,14 +134,20 @@
             "m_fPneumothoraxDeteriorationChancePerMinute": 0.4,
             "m_fMaxPneumothoraxScale": 0.5,
             "m_fPneumothoraxScaleDeteriorationStep": 0.2,
-            "m_fPneumothoraxArrestEnabled": 1,
+            "m_fPneumothoraxArrestEnabled": true,
             "m_fTensionPneumothoraxChance": 0.1,
             "m_fDeteriorateToTensionPneumothoraxChancePerMinute": 0.2,
+			"m_fTensionPneumothoraxStrokeVolumeScale": 0.455,
             "m_fDefaultRespiratoryRateBPM": 14.573,
             "m_fMaxRespiratoryRateBPM": 40.0,
+			"m_fCPRPassiveVentilationRateBPM": 0.5,
+			"m_fDefaultOxygenConsumptionMMOLPS": 0.208,
+			"m_fHypoxicOxygenConsumptionMMOLPS": 0.013,
+			"m_fDefaultRER": 0.8,
+			"m_fHypoxicRER": 1.2,
             "m_fDefaultSpO2": 97.149,
             "m_fDefaultPalvCO2KPA": 5.21,
-            "m_bPaCO2Enabled": 1
+            "m_bPaCO2Enabled": true
           },
           "m_ACE_Finger_Settings": {
             "m_fMaxPointingDistanceM": 1000.0,
@@ -144,13 +155,15 @@
             "m_fPingRangeM": 5.0,
             "m_fMapPointingRangeM": 10.0
           },
-          "m_ACE_Overheating_Settings": {
+          "m_ACE_Overheating": {
             "m_fHeatingScale": 1.0,
             "m_fDefaultAirCoolingScale": 1.0,
             "m_fOpenBoltAirCoolingScale": 1.3,
             "m_fWaterCoolingScale": 18.0,
+			"m_fWaterCoolingFlaskConsumptionPerExecution": 0.1,
             "m_fJamChanceScale": 1.0,
             "m_fClearJamFailureChance": 0.1,
+			"m_bRemoveMagazineForClearingJam": true,
             "m_fGunpowderAutoignitionTemperature": 473.15,
             "m_fBaseHeatTransferCoefficient": 125.63,
             "m_fBarrel2BulletMassScaledTemperatureRateConstant": 2.031,
@@ -158,7 +171,7 @@
             "m_fMinSmokeTemperature": 500.0,
             "m_fMinGlowTemperature": 800.0
           },
-          "m_ACE_CookOff_Settings": {
+          "m_ACE_CookOff": {
             "m_fMinCookOffDelay": 5.0,
             "m_fMaxCookOffDelay": 11.0
           },
