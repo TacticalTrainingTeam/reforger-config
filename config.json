@@ -41,7 +41,7 @@
       "persistence": {
         "autoSaveInterval": 10,
         "saveRetention": 10,
-        "loadSessionSave": true,
+        "loadSessionSave": false,
         "keepSessionSave": false,
         "hiveId": 0,
         "databases": {},
@@ -255,6 +255,16 @@
         "modId": "667B230F9505C8BA",
         "name": "ACE Weather Dev"
       },
+	  {
+		"modId": "65AD7C75826B46C6",
+		"name": "ACE Radio Dev",
+		"version": "1.5.44"
+	  },
+	  {
+		"modId": "6A6B47EE931B1A21",
+		"name": "ACE Wirecutters Dev",
+		"version": "1.5.44"
+	  },
 	  {
         "modId": "6AD6C63AAC2A63D1",
         "name": "Congos Mission Architect"
