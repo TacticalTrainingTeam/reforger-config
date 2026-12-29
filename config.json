@@ -255,31 +255,101 @@
         "modId": "667B230F9505C8BA",
         "name": "ACE Weather Dev"
       },
-	  {
-        "modId": "6AD6C63AAC2A63D1",
-        "name": "Congos Mission Architect"
-      },
-	  {
-        "modId": "6A4F3EF9908A604F",
-        "name": "Congos Tactical Graphics"
-      },
       {
         "modId": "65AD7C75826B46C6",
-        "name": "ACE Radio Dev",
-        "version": "1.5.44"
+        "name": "ACE Radio Dev"
       },
       {
         "modId": "6A6B47EE931B1A21",
-        "name": "ACE Wirecutters Dev",
-        "version": "1.5.44"
+        "name": "ACE Wirecutters Dev"
+      },
+      {
+        "modId": "79EE646829B0E1A5",
+        "name": "Andx LKW 2t mil"
+      },
+      {
+        "modId": "A006DFB3BF480ADF",
+        "name": "Andx KAT1"
+      },
+      {
+        "modId": "1C5C9F3FEE5F81AF",
+        "name": "Andx Fennek"
+      },
+      {
+        "modId": "62DA2C805FEB90A1",
+        "name": "Dax Humvees"
+      },
+      {
+        "modId": "6A7B0906EEB68624",
+        "name": "Kova x Armory"
       },
       {
         "modId": "6AD6C63AAC2A63D1",
         "name": "Congos Mission Architect"
       },
       {
+        "modId": "6B2F549CF7A22920",
+        "name": "Architect Addons"
+      },
+      {
         "modId": "6A4F3EF9908A604F",
         "name": "Congos Tactical Graphics"
+      },
+      {
+        "modId": "69DAA3CE2A5821AA",
+        "name": "Pegasus Realistic Radios"
+      },
+      {
+        "modId": "5F268647F8A1A1F4",
+        "name": "CRX Enfusion A.I."
+      },
+      {
+        "modId": "691B466D9B779E10",
+        "name": "GTG Dynamic Voice Range"
+      },
+      {
+        "modId": "68C6D7DD75DBDB57",
+        "name": "Realistic Combat Sound Mod"
+      },
+      {
+        "modId": "612F512CD4CB21D5",
+        "name": "WCS_Earplugs"
+      },
+      {
+        "modId": "61ECB5EFAA346151",
+        "name": "TacticalAnimationOverhaul TEST"
+      },
+      {
+        "modId": "64F869693699EEA7",
+        "name": "Identity & Character Selector"
+      },
+      {
+        "modId": "5B0D1E4380971EBD",
+        "name": "COALITION Squad Interface"
+      },
+      {
+        "modId": "6A2CF36B4BA21E0B",
+        "name": "SNK GM Voice"
+      },
+      {
+        "modId": "6858E3C74D3CB594",
+        "name": "15thMEU Teleporter"
+      },
+      {
+        "modId": "69C959D0496E7425",
+        "name": "GM Mod"
+      },
+      {
+        "modId": "60B2AD8092C4C94A",
+        "name": "Disable GM Dynamic Simulation"
+      },
+      {
+        "modId": "7C34A18E9D6F205B",
+        "name": "NIRE - Advanced GM"
+      },
+      {
+        "modId": "6B35B5016ED8593B",
+        "name": "TTT Resupply"
       },
       {
         "modId": "6B2AC001AAAE0815",
